@@ -1,5 +1,3 @@
-# Hr-attrition-dashboard
-
 # HR Attrition Dashboard
 
 A 3-page Power BI dashboard exploring factors linked to employee attrition.
